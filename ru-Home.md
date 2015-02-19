@@ -6,7 +6,7 @@
 2. Оглавление
 3. [Попап](#user-content-3-Попап)  
 3.1. [API](#user-content-31-api)  
-3.1.1. [new **Popup**(**content**, _[**options**]_)](user-content-311-new-popupcontent-options)  
+3.1.1. [new **Popup**(**content**, _[**options**]_)](#user-content-311-new-popupcontent-options)  
 3.1.2. [Popup.prototype.**open**()](#user-content-312-popupprototypeopen)  
 3.1.3. [Popup.prototype.**close**()](#user-content-313-popupprototypeclose)  
 3.1.4. [Popup.prototype.**center**()](#user-content-314-popupprototypecenter)  
