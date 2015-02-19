@@ -170,16 +170,16 @@ myPopup.open();
 </script>
 <script>
 var content = $.parseHTML($('#exampleTemplate').html()),
-        popup = new Popup(content, {
-            modal: true
-        });
+    popup = new Popup(content, {
+        modal: true
+    });
 popup
-        .sub('yes', function(){
-            console.log('Удаляем сообщение');
-        })
-        .sub('no', function(){
-            console.log('Передумали удалять сообщение');
-        });
+    .sub('yes', function(){
+        console.log('Удаляем сообщение');
+    })
+    .sub('no', function(){
+        console.log('Передумали удалять сообщение');
+    });
 popup.open();
 /* При нажатии на любую из ссылок в открывшемся попапе в консоль будет выведено
 соотвутствующее сообщение, а попап закрыт */
